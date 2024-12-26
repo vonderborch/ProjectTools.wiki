@@ -19,9 +19,13 @@
 
 #### Parameters
 
-| Name | Is Required | Default Value | Type | Description |
-| ---- | ----------- | ------------- | ---- | ----------- |
-| force | false | false | bool | Overrides the existing directory if it already exists. |
+| Name | Short Name | Is Required | Default Value | Type | Description |
+| ---- | ---------- | ----------- | ------------- | ---- | ----------- |
+| force | f | false | false | bool | Overrides the existing directory if it already exists. |
+| parent-output-directory | o | true | | string | The parent output directory for the new solution. |
+| template | t | false | tr| bool | Overrides the existing directory if it already exists. |
+| force | f | false | false | bool | Overrides the existing directory if it already exists. |
+| force | f | false | false | bool | Overrides the existing directory if it already exists. |
 
 #### Example Commands
 
